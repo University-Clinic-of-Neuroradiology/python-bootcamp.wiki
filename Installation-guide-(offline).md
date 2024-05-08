@@ -1,4 +1,4 @@
-# Note to participants of our Bootcamp
+## Note to participants of our Bootcamp
 
 There is no need to follow any installation process if you are using Google Colab. Instructions below are for setting it up yourself.
 
