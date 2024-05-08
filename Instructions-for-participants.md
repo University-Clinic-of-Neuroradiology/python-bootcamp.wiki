@@ -54,7 +54,7 @@ With the notebook directory open, you can run the notebook cells just as you wou
 
 ## Getting the Data
 
-Some exercises use data that you will need.
+Some exercises use data that you will need. The data is always stored in the respective skill track and is loaded directly into the notebooks. So you don't have to do anything else!
 
 
 ## Get started with the course
